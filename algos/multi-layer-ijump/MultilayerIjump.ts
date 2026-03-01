@@ -347,13 +347,6 @@ export class MultilayerIjump extends GeneralizedAstarAutorouter {
           dir.dl === forwardDir.dl * -1
         ) {
           return false
-        } else if (
-          dir.dx === forwardDir.dx &&
-          dir.dy === forwardDir.dy &&
-          dir.dl === forwardDir.dl &&
-          node.parent?.obstacleHit
-        ) {
-          return false
         }
         return true
       })
